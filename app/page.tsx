@@ -201,7 +201,7 @@ const faqs = [
   {
     question: "What if a website I need is not on the approved list?",
     answer:
-      "Email support@laptopforwriters.com to request it. We review requests and add sites that fit the research and writing purpose of Laptop for Writers.",
+      "Email laptopforwriters@gmail.com to request it. We review requests and add sites that fit the research and writing purpose of Laptop for Writers.",
   },
 ];
 
@@ -486,10 +486,10 @@ export default function Home() {
           <p className="scroll-reveal mx-auto mt-6 max-w-2xl text-center text-lg leading-8 text-slate-700">
             Email us at{" "}
             <a
-              href="mailto:support@laptopforwriters.com"
+              href="mailto:laptopforwriters@gmail.com"
               className="font-semibold text-slate-950 underline decoration-sky-400 decoration-2 underline-offset-4 transition hover:text-sky-800"
             >
-              support@laptopforwriters.com
+              laptopforwriters@gmail.com
             </a>{" "}
           </p>
         </div>
